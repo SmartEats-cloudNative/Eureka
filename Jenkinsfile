@@ -79,6 +79,7 @@ pipeline {
 
 
 
+
     stage('Update Image Tag in GitOps') {
       steps {
          checkout scmGit(branches: [[name: '*/main']], extensions: [], userRemoteConfigs: [[ credentialsId: 'GITHUB_PAT', url: 'https://github.com/SmartEats-cloudNative/deployment-folder.git']])
